@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Machine Learning Engineer specializing in Computer Vision, NLP, and Speech Recognition. I like solving complex problems revolving around data. I am also a secondary web developer!<br>🔭 I’m currently researching and experimenting with object detection and multimodal Large Language Models!<br>🌱 I’m learning something new every day.<br>👯 I’m looking to collaborate with other developers for experimentation and Open Source contributions.<br>🥅 2025 Goals: Improve myself and contribute more to Open Source projects.<br>💬 Ask me about Cricket and ML-related stuff.<br>⚡ Fun fact: I play chess and listen to instrumental music. In my free time, I also play cricket.
+I'm a Machine Learning Engineer specializing in Computer Vision, NLP, and Speech Recognition. I like solving complex problems revolving around data. I am also a secondary web developer!<br>🔭 I’m currently researching and experimenting with object detection and multimodal Large Language Models!<br>🌱 I’m learning something new every day.<br>👯 I’m looking to collaborate with other developers for experimentation and Open Source contributions.<br>🥅 2027 Goals: Improve myself and keep learning.<br>💬 Ask me about Cricket and ML-related stuff.<br>⚡ Fun fact: I play chess and listen to instrumental music. In my free time, I also play cricket.
 
 
 ## 🌐 Socials:
